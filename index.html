@@ -6,13 +6,13 @@
 <title>Jadwal Umrah 1448H 2027 – Arrayyan Al Mubarak</title>
 <meta name="description" content="Jadwal umrah 1448H Januari–Maret 2027 dari Arrayyan Al Mubarak: plus Doha, Turki, Oman, Ramadhan & Syawal. Lihat detail paket dan konsultasi gratis via WhatsApp.">
 <meta name="theme-color" content="#6e0707">
-<link rel="icon" href="img/logo.png">
+<link rel="icon" href="logo.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Jadwal Umrah 1448H 2027 – Arrayyan Al Mubarak">
 <meta property="og:description" content="7 program umrah Januari–Maret 2027. Lihat detail paket, unduh e-book persiapan umrah gratis, dan konsultasi via WhatsApp.">
-<meta property="og:image" content="img/ebook.jpg">
+<meta property="og:image" content="ebook.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TravelAgency","name":"PT. Arrayyan Al Mubarak","url":"https://arrayyan.travel","logo":"img/logo.png","sameAs":["https://www.instagram.com/arrayyan_almubarak","https://www.facebook.com/arrayyangroup","https://www.tiktok.com/@arrayyantravelofficial","https://www.youtube.com/channel/arrayyanalmubarak"],"telephone":["+6285711150357","+6281370700357"],
+{"@context":"https://schema.org","@type":"TravelAgency","name":"PT. Arrayyan Al Mubarak","url":"https://arrayyan.travel","logo":"logo.png","sameAs":["https://www.instagram.com/arrayyan_almubarak","https://www.facebook.com/arrayyangroup","https://www.tiktok.com/@arrayyantravelofficial","https://www.youtube.com/channel/arrayyanalmubarak"],"telephone":["+6285711150357","+6281370700357"],
 "address":[{"@type":"PostalAddress","streetAddress":"Jl. Jatibening Raya II, Kav. 3A, Jatibening","addressLocality":"Pondok Gede, Bekasi","postalCode":"17412","addressCountry":"ID"},
 {"@type":"PostalAddress","streetAddress":"Jl. Pahlawan Revolusi No. 12, Pondok Bambu","addressLocality":"Jakarta Timur","postalCode":"13430","addressCountry":"ID"}]}
 </script>
@@ -100,12 +100,12 @@ body.lock{overflow:hidden}
 </head>
 <body>
 
-<div class="top"><img src="img/logo.png" alt="Logo Arrayyan Al Mubarak" width="200" height="62"></div>
+<div class="top"><img src="logo.png" alt="Logo Arrayyan Al Mubarak" width="200" height="62"></div>
 
 <header class="glass c">
   <h1>E-Book Gratis!</h1>
   <div class="eb">
-    <img src="img/ebook.jpg" alt="Cover e-book Persiapan Umrah Biar Kamu Gak Asal Berangkat dari Arrayyan Al Mubarak" width="800" height="450">
+    <img src="ebook.jpg" alt="Cover e-book Persiapan Umrah Biar Kamu Gak Asal Berangkat dari Arrayyan Al Mubarak" width="800" height="450">
     <div>
       <strong>Persiapan Umrah Biar Kamu Gak Asal Berangkat.</strong>
       <ul><li>Gratis, langsung unduh</li><li>Ringkas dan mudah dipahami</li><li>Cocok untuk jamaah pertama kali</li></ul>
@@ -185,7 +185,7 @@ for(let i=0;i<P.length;i+=PER){
   const g=document.createElement("div");g.className="pg";
   P.slice(i,i+PER).forEach(([n,nama,tgl])=>{
     const b=document.createElement("button");b.className="k";b.type="button";
-    b.innerHTML=`<img src="img/t/p${n}a.jpg" loading="lazy" width="440" height="622" alt="Flyer ${nama} keberangkatan ${tgl}"><b>${nama}</b><small>${tgl}</small>`;
+    b.innerHTML=`<img src="t${n}.jpg" loading="lazy" width="440" height="622" alt="Flyer ${nama} keberangkatan ${tgl}"><b>${nama}</b><small>${tgl}</small>`;
     b.onclick=()=>buka(n,nama,tgl);g.append(b)});
   sl.append(g);dots.append(document.createElement("i"));
 }
@@ -197,8 +197,8 @@ nav.forEach(b=>b.onclick=()=>sl.scrollBy({left:b.dataset.d*sl.clientWidth,behavi
 
 // Lightbox flyer
 function buka(n,nama,tgl){
-  $("d").src=`img/p${n}a.jpg`;$("d").alt=`Flyer depan ${nama} ${tgl}`;
-  $("bl").src=`img/p${n}b.jpg`;$("bl").alt=`Flyer belakang ${nama} ${tgl}: rincian itinerary`;
+  $("d").src=`p${n}a.jpg`;$("d").alt=`Flyer depan ${nama} ${tgl}`;
+  $("bl").src=`p${n}b.jpg`;$("bl").alt=`Flyer belakang ${nama} ${tgl}: rincian itinerary`;
   $("tanya").href=`https://wa.me/${WA}?text=`+encodeURIComponent(`Halo, saya mau tanya paket ${nama} - ${tgl}`);
   box.hidden=false;box.scrollTop=0;document.body.classList.add("lock");$("tutup").focus()}
 function tutup(){box.hidden=true;document.body.classList.remove("lock")}
@@ -214,11 +214,20 @@ function artikel(L){const ar=$("ar");ar.textContent="";L.forEach(x=>{
   if(x.kategori)f.append(el("b","tag",x.kategori));
   a.append(f,el("h3","",x.judul),el("p","",x.ringkas),el("em","","Baca selengkapnya »"),el("small","","Renanda • "+(x.tanggal||"")));ar.append(a)})}
 artikel([
- {judul:"1 Rajab 1448 H Jatuh Hari Ini: Doa Masuk Bulan Rajab, Niat Puasa, dan Amalan yang Dianjurkan",link:"https://arrayyan.travel/blog/informasi/1-rajab-1448-h-doa-niat-puasa-amalan/",kategori:"Informasi",tanggal:"10 Desember 2026",ringkas:"Pergantian bulan dalam kalender Hijriah selalu menghadirkan suasana batin yang berbeda…",gambar:"img/a1.jpg"},
- {judul:"Memahami Bipih Khusus: Komponen, Tahapan Pelunasan, dan Persiapan Haji Khusus",link:"https://arrayyan.travel/blog/umrah/memahami-bipih-khusus-komponen-tahapan-pelunasan-haji-khusus/",kategori:"Umrah",tanggal:"5 Desember 2026",ringkas:"Merencanakan ibadah Haji Khusus membutuhkan pemahaman istilah dan alur administrasi…",gambar:"img/a2.jpg"},
- {judul:"5 Destinasi Ziarah Bersejarah yang Nyaman Dikunjungi Saat Umrah Akhir Tahun",link:"https://arrayyan.travel/blog/destinasi/destinasi-ziarah-umrah-akhir-tahun-musim-dingin/",kategori:"Destinasi",tanggal:"4 Desember 2026",ringkas:"Perjalanan umrah akhir tahun juga kesempatan menapak tilas sejarah Islam…",gambar:"img/a3.jpg"},
- {judul:"Panduan Umrah Musim Dingin Desember: Perlengkapan Wajib agar Ibadah Tetap Hangat & Nyaman",link:"https://arrayyan.travel/blog/informasi/perlengkapan-umrah-musim-dingin-desember/",kategori:"Informasi",tanggal:"27 November 2026",ringkas:"Udara malam dan subuh di Makkah maupun Madinah cenderung lebih dingin…",gambar:"img/a4.jpg"}]);
-if(location.protocol.startsWith("http"))fetch("/api/artikel").then(r=>r.ok?r.json():[]).then(d=>{if(Array.isArray(d)&&d.length)artikel(d)}).catch(()=>{});
+ {judul:"1 Rajab 1448 H Jatuh Hari Ini: Doa Masuk Bulan Rajab, Niat Puasa, dan Amalan yang Dianjurkan",link:"https://arrayyan.travel/blog/informasi/1-rajab-1448-h-doa-niat-puasa-amalan/",kategori:"Informasi",tanggal:"10 Desember 2026",ringkas:"Pergantian bulan dalam kalender Hijriah selalu menghadirkan suasana batin yang berbeda…",gambar:"https://arrayyan.travel/wp-content/uploads/2026/12/Gemini_Generated_Image_wodbsrwodbsrwodb.jpeg"},
+ {judul:"Memahami Bipih Khusus: Komponen, Tahapan Pelunasan, dan Persiapan Haji Khusus",link:"https://arrayyan.travel/blog/umrah/memahami-bipih-khusus-komponen-tahapan-pelunasan-haji-khusus/",kategori:"Umrah",tanggal:"5 Desember 2026",ringkas:"Merencanakan ibadah Haji Khusus membutuhkan pemahaman istilah dan alur administrasi…",gambar:"https://arrayyan.travel/wp-content/uploads/2026/12/aece6ffe-d530-4155-bb7a-06eb6aba56c6.png"},
+ {judul:"5 Destinasi Ziarah Bersejarah yang Nyaman Dikunjungi Saat Umrah Akhir Tahun",link:"https://arrayyan.travel/blog/destinasi/destinasi-ziarah-umrah-akhir-tahun-musim-dingin/",kategori:"Destinasi",tanggal:"4 Desember 2026",ringkas:"Perjalanan umrah akhir tahun juga kesempatan menapak tilas sejarah Islam…",gambar:"https://arrayyan.travel/wp-content/uploads/2026/12/aad093ba5cb6e28a40efd7f38fb42af0.jpg"},
+ {judul:"Panduan Umrah Musim Dingin Desember: Perlengkapan Wajib agar Ibadah Tetap Hangat & Nyaman",link:"https://arrayyan.travel/blog/informasi/perlengkapan-umrah-musim-dingin-desember/",kategori:"Informasi",tanggal:"27 November 2026",ringkas:"Udara malam dan subuh di Makkah maupun Madinah cenderung lebih dingin…",gambar:"https://arrayyan.travel/wp-content/uploads/2026/11/image-1.png"}]);
+// Urutan: /api/artikel (Vercel) -> langsung dari WordPress blog -> cadangan statis di atas
+const wp=p=>({judul:p.title.rendered,link:p.link,
+  ringkas:teks(p.excerpt.rendered).split(/\s+/).filter(Boolean).slice(0,14).join(" ")+"…",
+  tanggal:new Date(p.date).toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}),
+  kategori:p._embedded?.["wp:term"]?.[0]?.find(t=>t.slug!=="blog")?.name||"",
+  gambar:p._embedded?.["wp:featuredmedia"]?.[0]?.media_details?.sizes?.medium_large?.source_url||p._embedded?.["wp:featuredmedia"]?.[0]?.source_url||p.yoast_head_json?.og_image?.[0]?.url||""});
+const ok=d=>Array.isArray(d)&&d.length?d:Promise.reject();
+fetch("/api/artikel").then(r=>r.json()).then(ok)
+  .catch(()=>fetch("https://arrayyan.travel/wp-json/wp/v2/posts?per_page=4&_embed").then(r=>r.json()).then(ok).then(L=>L.map(wp)))
+  .then(artikel).catch(()=>{});
 </script>
 </body>
 </html>
